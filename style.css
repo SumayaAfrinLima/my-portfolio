@@ -1248,3 +1248,10 @@ body.light-theme .header {
 .certificate-link:hover {
     text-decoration: underline;
 }
+
+/* Temporary Fix: Make All Sections Visible */
+.reveal {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
