@@ -464,21 +464,40 @@
 </section>
 
         <!-- Contact -->
-        <section class="section container" id="contact">
-            <div class="contact-box glass-card reveal">
-                <p class="eyebrow">HAVE A PROJECT OR AN IDEA?</p>
-                <h2>Let's Build Something <span class="gradient-text">Together.</span></h2>
-                <p>
-                    Feel free to reach out for collaboration, discussions
-                    or simply to connect.
-                </p>
+        
+<section class="section container" id="contact">
+    <div class="section-heading reveal">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Contact <span class="gradient-text">Me</span></h2>
+        <p>Have a question or want to work together? Send me a message.</p>
+    </div>
 
-                <a href="mailto:sumayaafrinlima@gmail.com" class="btn btn-primary">Say Hello ✉</a>
+    <form class="contact-form glass-card reveal"
+          action="https://formsubmit.co/sumayaafrinlima@gmail.com"
+          method="POST">
 
-                <div class="contact-links">
-                    <a href="mailto:sumayaafrinlima@gmail.com">✉ sumayaafrinlima@gmail.com</a>
-                    <a href="https://github.com/SumayaAfrinLima" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                    <a href="https://www.linkedin.com/in/sumaya-afrin-lima-a454643a8" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <input type="hidden" name="_subject"
+               value="New Message from Portfolio Website">
+
+        <input type="hidden" name="_captcha" value="true">
+
+        <input type="text" name="name"
+               placeholder="Your Name" required>
+
+        <input type="email" name="email"
+               placeholder="Your Email" required>
+
+        <textarea name="message"
+                  placeholder="Write your message..."
+                  rows="6" required></textarea>
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+    </form>
+</section>
+
+                    
                 </div>
             </div>
         </section>
@@ -496,5 +515,10 @@
     <button id="back-to-top" aria-label="Back to top">↑</button>
 
     <script src="script.js"></script>
+    
+<button id="backToTop" title="Back to Top">
+    ↑
+</button>
+
 </body>
 </html>
