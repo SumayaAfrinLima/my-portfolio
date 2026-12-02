@@ -1045,3 +1045,93 @@ body.light-theme .header {
         grid-template-columns: 1fr;
     }
 }
+
+/* Academic Highlights */
+.highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.highlight-card {
+    padding: 28px;
+    min-height: 210px;
+}
+
+.highlight-icon {
+    display: block;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.highlight-label {
+    color: #35d5d0;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.highlight-card h3 {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+/* Work Process */
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.process-card {
+    padding: 25px 22px;
+    min-height: 205px;
+}
+
+.process-number {
+    display: block;
+    color: #35d5d0;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.process-card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.process-card p {
+    line-height: 1.7;
+}
+
+/* PDF Certificate */
+.certificate-pdf {
+    min-height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1d4ed8;
+    background: #fff;
+    border-radius: 12px;
+    font-weight: 700;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .highlight-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .highlight-grid,
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
