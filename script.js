@@ -138,42 +138,31 @@ window.addEventListener("scroll", function () {
 /* =========================
    6. BACK TO TOP BUTTON
 ========================= */
-const backToTop = document.getElementById("back-to-top");
+const backToTop = document.getElementById("backToTop");
 
-window.addEventListener("scroll", function () {
-    if (window.scrollY > 400) {
-        backToTop.classList.add("visible");
-    } else {
-        backToTop.classList.remove("visible");
-    }
-});
-
-backToTop.addEventListener("click", function () {
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
+if (backToTop) {
+    window.addEventListener("scroll", function () {
+        if (window.scrollY > 300) {
+            backToTop.style.display = "block";
+        } else {
+            backToTop.style.display = "none";
+        }
     });
-});
+
+    backToTop.addEventListener("click", function () {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    });
+}
 
 /* =========================
    7. CURRENT YEAR
 ========================= */
-document.getElementById("year").textContent = new Date().getFullYear();
+const yearElement = document.getElementById("year");
 
-const backToTop = document.getElementById("backToTop");
-
-window.addEventListener("scroll", function () {
-    if (window.scrollY > 300) {
-        backToTop.style.display = "block";
-    } else {
-        backToTop.style.display = "none";
-    }
-});
-
-backToTop.addEventListener("click", function () {
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-    });
-});
+if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+}
 
