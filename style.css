@@ -1201,3 +1201,50 @@ body.light-theme .header {
     transform: translateY(-5px);
 }
 
+
+/* Experience and Scouting Cards */
+.experience-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(0, 220, 200, 0.2);
+    border-radius: 18px;
+    padding: 28px;
+    margin-bottom: 22px;
+    transition: 0.3s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-5px);
+    border-color: #00dcca;
+    box-shadow: 0 8px 25px rgba(0, 220, 200, 0.1);
+}
+
+.experience-card h3 {
+    margin: 14px 0 10px;
+    line-height: 1.5;
+}
+
+.experience-card p {
+    line-height: 1.8;
+    opacity: 0.85;
+}
+
+.experience-tag {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: rgba(0, 220, 200, 0.12);
+    color: #00dcca;
+    font-size: 13px;
+}
+
+.certificate-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: #00dcca;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.certificate-link:hover {
+    text-decoration: underline;
+}
